@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ember & Oak — Fine Dining</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet" />
+</head>
+
+<body>
+
+    <!-- ===== NAVIGATION ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo">Ember <span>&</span> Oak</a>
+            <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#menu" class="nav-link">Menu</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="nav-cta">Reserve a Table</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ===== HOME / HERO ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <p class="hero-tagline">Est. 2018 · Fine Dining Experience</p>
+            <h1 class="hero-title">Where Every <em>Flame</em><br>Tells a Story</h1>
+            <p class="hero-sub">Handcrafted dishes rooted in tradition,<br>elevated by passion and fire.</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+                <a href="#about" class="btn btn-ghost">Our Story</a>
+            </div>
+        </div>
+        <div class="hero-scroll-hint">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- ===== HIGHLIGHTS STRIP ===== -->
+    <section class="highlights">
+        <div class="highlight-item">
+            <span class="hi-icon">🌿</span>
+            <div>
+                <strong>Farm to Table</strong>
+                <p>Locally sourced seasonal ingredients</p>
+            </div>
+        </div>
+        <div class="highlight-item">
+            <span class="hi-icon">🔥</span>
+            <div>
+                <strong>Wood-Fire Cooking</strong>
+                <p>Authentic open-flame techniques</p>
+            </div>
+        </div>
+        <div class="highlight-item">
+            <span class="hi-icon">🍷</span>
+            <div>
+                <strong>Curated Wine List</strong>
+                <p>200+ labels from world-class estates</p>
+            </div>
+        </div>
+        <div class="highlight-item">
+            <span class="hi-icon">⭐</span>
+            <div>
+                <strong>Award-Winning</strong>
+                <p>Michelin Recommended 2023 & 2024</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section class="menu-section" id="menu">
+        <div class="section-header">
+            <p class="section-label">Curated Selection</p>
+            <h2 class="section-title">Our Signature Menu</h2>
+            <p class="section-sub">Each dish is a reflection of the season's finest offerings, prepared with care and
+                intention.</p>
+        </div>
+
+        <div class="menu-tabs">
+            <button class="tab-btn active" data-tab="starters">Starters</button>
+            <button class="tab-btn" data-tab="mains">Mains</button>
+            <button class="tab-btn" data-tab="desserts">Desserts</button>
+            <button class="tab-btn" data-tab="drinks">Drinks</button>
+        </div>
+
+        <!-- Starters -->
+        <div class="menu-grid active" id="tab-starters">
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1541014741259-de529411b96a?w=500&q=80"
+                        alt="Burrata Salad" />
+                    <span class="menu-badge">Chef's Pick</span>
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Heirloom Burrata</h3>
+                        <span class="price">$18</span>
+                    </div>
+                    <p>Creamy burrata, roasted stone fruit, balsamic reduction, toasted hazelnuts & micro basil.</p>
+                    <span class="diet-tag">🌱 Vegetarian</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1603360946369-dc9bb6258143?w=500&q=80"
+                        alt="Seared Scallops" />
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Pan-Seared Scallops</h3>
+                        <span class="price">$24</span>
+                    </div>
+                    <p>Day-boat scallops, cauliflower purée, crispy capers, lemon-caper brown butter.</p>
+                    <span class="diet-tag">🐟 Seafood</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=500&q=80" alt="Soup" />
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Roasted Tomato Bisque</h3>
+                        <span class="price">$14</span>
+                    </div>
+                    <p>Wood-roasted heirloom tomatoes, smoked cream, sourdough croutons, fresh chive oil.</p>
+                    <span class="diet-tag">🌱 Vegetarian</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mains -->
+        <div class="menu-grid" id="tab-mains">
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1558030006-450675393462?w=500&q=80" alt="Steak" />
+                    <span class="menu-badge">Signature</span>
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Oak-Grilled Ribeye</h3>
+                        <span class="price">$58</span>
+                    </div>
+                    <p>14oz dry-aged ribeye, compound herb butter, truffle fries, roasted bone marrow.</p>
+                    <span class="diet-tag">🥩 Beef</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?w=500&q=80" alt="Salmon" />
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Cedar Plank Salmon</h3>
+                        <span class="price">$42</span>
+                    </div>
+                    <p>Wild-caught salmon, lemon-dill crème fraîche, asparagus, forbidden rice, pea shoots.</p>
+                    <span class="diet-tag">🐟 Seafood</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=500&q=80" alt="Pasta" />
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Black Truffle Tagliatelle</h3>
+                        <span class="price">$36</span>
+                    </div>
+                    <p>House-made pasta, Périgord truffle, aged Parmigiano, slow-cooked egg yolk, chives.</p>
+                    <span class="diet-tag">🌱 Vegetarian</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-grid" id="tab-desserts">
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=500&q=80" alt="Dessert" />
+                    <span class="menu-badge">Fan Favourite</span>
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Burnt Basque Cheesecake</h3>
+                        <span class="price">$14</span>
+                    </div>
+                    <p>Silky cream cheese, caramelised crust, seasonal berry compote, Tahitian vanilla.</p>
+                    <span class="diet-tag">🌱 Vegetarian</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&q=80"
+                        alt="Chocolate" />
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Dark Chocolate Fondant</h3>
+                        <span class="price">$16</span>
+                    </div>
+                    <p>Valrhona 72% chocolate, molten centre, salted caramel, Madagascan vanilla ice cream.</p>
+                    <span class="diet-tag">🌱 Vegetarian</span>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=500&q=80"
+                        alt="Panna Cotta" />
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Rose Panna Cotta</h3>
+                        <span class="price">$12</span>
+                    </div>
+                    <p>Delicate rose-scented cream, raspberry coulis, candied petals, almond tuile.</p>
+                    <span class="diet-tag">🌱 Vegan Option</span>
+                </div>
+            </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-grid" id="tab-drinks">
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?w=500&q=80" alt="Cocktail" />
+                    <span class="menu-badge">New</span>
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Ember Sour</h3>
+                        <span class="price">$16</span>
+                    </div>
+                    <p>Mezcal, smoked honey, fresh lemon, egg white foam, activated charcoal garnish.</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=500&q=80" alt="Wine" />
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Estate Pinot Noir</h3>
+                        <span class="price">$22 / glass</span>
+                    </div>
+                    <p>Willamette Valley, Oregon. Silky tannins, dark cherry, earthy undertones.</p>
+                </div>
+            </div>
+            <div class="menu-card">
+                <div class="menu-card-img">
+                    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=500&q=80" alt="Mocktail" />
+                </div>
+                <div class="menu-card-body">
+                    <div class="menu-card-top">
+                        <h3>Garden Spritz</h3>
+                        <span class="price">$10</span>
+                    </div>
+                    <p>Cucumber, elderflower, mint, lime, soda — refreshing non-alcoholic option.</p>
+                    <span class="diet-tag">🌱 Non-Alcoholic</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section class="about-section" id="about">
+        <div class="about-grid">
+            <div class="about-images">
+                <img class="about-img-main"
+                    src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=700&q=80"
+                    alt="Restaurant interior" />
+                <img class="about-img-accent"
+                    src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=400&q=80" alt="Chef at work" />
+            </div>
+            <div class="about-content">
+                <p class="section-label">Our Story</p>
+                <h2 class="section-title">Born From a Love<br>of <em>Honest</em> Food</h2>
+                <p>Ember & Oak was founded in 2018 by Chef Marco Delacroix, a Lyonnaise-trained cook with roots in the
+                    Pacific Northwest. His vision: a restaurant that honours its ingredients as much as its guests.</p>
+                <p>Every recipe begins with a walk through our partner farms at dawn, selecting what's at peak ripeness.
+                    The wood-fire hearth at the heart of our kitchen does the rest — coaxing out flavours that no gas
+                    flame could match.</p>
+                <div class="about-stats">
+                    <div class="stat">
+                        <strong>6+</strong>
+                        <span>Years of Excellence</span>
+                    </div>
+                    <div class="stat">
+                        <strong>12</strong>
+                        <span>Local Farm Partners</span>
+                    </div>
+                    <div class="stat">
+                        <strong>4.9★</strong>
+                        <span>Average Guest Rating</span>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary">Book Your Table</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials">
+        <p class="section-label" style="text-align:center">What Guests Say</p>
+        <h2 class="section-title" style="text-align:center">Voices From Our Table</h2>
+        <div class="testimonial-grid">
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"The truffle tagliatelle was the single best dish I've eaten in a decade. The atmosphere, the service
+                    — everything was flawless."</p>
+                <cite>— Priya S., Mumbai</cite>
+            </div>
+            <div class="testimonial-card featured">
+                <div class="stars">★★★★★</div>
+                <p>"Ember & Oak is in a league of its own. The oak-grilled ribeye is a religious experience. We've
+                    already booked our third visit."</p>
+                <cite>— James & Claire W., London</cite>
+            </div>
+            <div class="testimonial-card">
+                <div class="stars">★★★★★</div>
+                <p>"Michelin deserves to give these folks two stars, not one recommendation. An unforgettable
+                    anniversary dinner. Thank you."</p>
+                <cite>— David M., New York</cite>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section class="contact-section" id="contact">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <p class="section-label">Reach Us</p>
+                <h2 class="section-title">Reserve Your<br><em>Perfect Evening</em></h2>
+                <div class="contact-details">
+                    <div class="contact-item">
+                        <span class="c-icon">📍</span>
+                        <div>
+                            <strong>Address</strong>
+                            <p>42 Fireside Lane, Portland, OR 97201</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="c-icon">📞</span>
+                        <div>
+                            <strong>Phone</strong>
+                            <p>(503) 555-0192</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="c-icon">✉️</span>
+                        <div>
+                            <strong>Email</strong>
+                            <p>hello@emberandoak.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="c-icon">🕐</span>
+                        <div>
+                            <strong>Hours</strong>
+                            <p>Tue–Sun: 5:00 PM – 10:30 PM<br>Monday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrap">
+                <form class="contact-form" id="contactForm" novalidate>
+                    <h3>Send Us a Message</h3>
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" placeholder="Your name" required />
+                        <span class="field-error" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" placeholder="you@example.com" required />
+                        <span class="field-error" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date" />
+                    </div>
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" name="guests">
+                            <option value="">Select guests</option>
+                            <option>1–2</option>
+                            <option>3–4</option>
+                            <option>5–6</option>
+                            <option>7+</option>
+                        </select>
+                    </div>
+                    <div class="form-group full">
+                        <label for="message">Message or Special Requests</label>
+                        <textarea id="message" name="message" rows="4"
+                            placeholder="Anniversaries, allergies, dietary needs..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-btn">Send Reservation Request</button>
+                    <div class="form-success" id="formSuccess">
+                        ✅ Thank you! We'll confirm your reservation within 24 hours.
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <p class="footer-logo">Ember <span>&</span> Oak</p>
+                <p>Where fire meets flavour.<br>Portland's home of honest fine dining.</p>
+            </div>
+            <div class="footer-links">
+                <strong>Navigate</strong>
+                <a href="#home">Home</a>
+                <a href="#menu">Menu</a>
+                <a href="#about">About Us</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-links">
+                <strong>Visit</strong>
+                <a href="#">Private Dining</a>
+                <a href="#">Gift Cards</a>
+                <a href="#">Careers</a>
+                <a href="#">Press</a>
+            </div>
+            <div class="footer-links">
+                <strong>Follow</strong>
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">TripAdvisor</a>
+                <a href="#">OpenTable</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2025 Ember & Oak Restaurant. All rights reserved.</p>
+            <p>Crafted with ❤️ in Portland, Oregon</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
